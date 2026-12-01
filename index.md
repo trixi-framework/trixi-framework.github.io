@@ -144,6 +144,11 @@ listed above. Author names of Trixi.jl's main developers are in *italics*.
 
 ### 2026
 
+* Shankar, *Chan*,
+  **Higher-order stabilized Runge-Kutta methods suitable for solution limiting**, 2026.\\
+  [![arXiv:2611.38369](https://img.shields.io/badge/arXiv-2611.38369-yellow)](https://arxiv.org/abs/2611.38369)
+  [![reproduce me!](https://img.shields.io/badge/reproduce-me!-brightgreen)](https://github.com/Sreeram-Shankar/CRKG)
+
 * Farrell, Lucas,
   **Characterizing electronic scattering rates with transport in multiterminal devices**,
   Physical Review B (114) 295113, 2026.\\
