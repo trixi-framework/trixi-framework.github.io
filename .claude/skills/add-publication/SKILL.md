@@ -112,7 +112,9 @@ the affected lines). Point out anything you inferred or are unsure about
 
 Sections under `## Publications` are grouped by `### <YEAR>` in reverse-
 chronological order; within a year, the newest additions go at the **top** of
-that year's list.
+that year's list. All year groups sit inside the `@@publications` ... `@@`
+block, which numbers the entries on the rendered page; keep new headings and
+entries inside it, as plain `* ` bullets without numbers.
 
 - **New entry**: insert at the top of the matching `### <YEAR>` group. If that
   year heading doesn't exist yet, create it in the correct position.

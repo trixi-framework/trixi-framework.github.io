@@ -188,3 +188,24 @@ td {
 table tbody tr td {
   border: 1px solid lightgray;
 }
+
+/* Publications are numbered in descending order (oldest = [1]). The class
+   `numbered` and the counter start value are set by the script in foot.html;
+   without it, the publications keep plain bullets. */
+.publications.numbered > ul {
+  list-style: none;
+}
+
+.publications.numbered > ul > li {
+  counter-increment: publication -1;
+  position: relative;
+}
+
+.publications.numbered > ul > li::before {
+  content: "[" counter(publication) "]";
+  position: absolute;
+  top: 0;
+  right: 100%;
+  margin-right: 0.5em;
+  white-space: nowrap;
+}
