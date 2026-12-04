@@ -144,6 +144,15 @@ listed above. Author names of Trixi.jl's main developers are in *italics*.
 
 ### 2026
 
+* Bach, *Gassner*,
+  **Entropy-conservative DGSEM for the multi-fluid 5-moment Vlasov-Maxwell-GLM equations**, 2026.\\
+  [![arXiv:2612.06263](https://img.shields.io/badge/arXiv-2612.06263-yellow)](https://arxiv.org/abs/2612.06263)
+  [![reproduce me!](https://img.shields.io/badge/reproduce-me!-brightgreen)](https://github.com/dlbach/paper_2026_entropy_5moment_dgsem)
+
+* Park, *Chan*,
+  **A comparison of high order entropy stable discontinuous Galerkin methods for compressible flows**, 2026.\\
+  [![arXiv:2612.05951](https://img.shields.io/badge/arXiv-2612.05951-yellow)](https://arxiv.org/abs/2612.05951)
+
 * Shankar, *Chan*,
   **Higher-order stabilized Runge-Kutta methods suitable for solution limiting**, 2026.\\
   [![arXiv:2611.38369](https://img.shields.io/badge/arXiv-2611.38369-yellow)](https://arxiv.org/abs/2611.38369)
