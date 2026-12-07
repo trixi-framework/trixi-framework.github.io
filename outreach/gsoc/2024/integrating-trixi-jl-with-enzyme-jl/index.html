@@ -115,3 +115,11 @@
   </div>
 </div>
 </div>
+    <script>
+      // Number the publications in descending order (see basic.css).
+      document.querySelectorAll(".publications").forEach(function (div) {
+        var count = div.querySelectorAll(":scope > ul > li").length;
+        div.style.counterReset = "publication " + (count + 1);
+        div.classList.add("numbered");
+      });
+    </script>
