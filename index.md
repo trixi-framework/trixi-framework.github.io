@@ -124,9 +124,10 @@ listed below. If you have a project that you would like to see listed here, plea
   A package for performing shock tube simulations with Trixi.jl.
 
 ## Publications
+
+@@publications
 The following publications make use of Trixi.jl or one of the other packages
 listed above. Author names of Trixi.jl's main developers are in *italics*.
-
 
 ### 2027
 
@@ -683,7 +684,7 @@ listed above. Author names of Trixi.jl's main developers are in *italics*.
   [![arXiv:2008.10593](https://img.shields.io/badge/arXiv-2008.10593-yellow)](https://arxiv.org/abs/2008.10593)
   [![doi:10.1016/j.jcp.2021.110467](https://zenodo.org/badge/doi/10.1016/j.jcp.2021.110467.svg)](https://doi.org/10.1016/j.jcp.2021.110467)
   [![reproduce me!](https://img.shields.io/badge/reproduce-me!-brightgreen)](https://github.com/trixi-framework/paper-self-gravitating-gas-dynamics)
-
+@@
 
 ## Talks
 
