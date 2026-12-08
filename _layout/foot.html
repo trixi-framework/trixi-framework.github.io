@@ -1,6 +1,7 @@
 <!-- CONTENT ENDS HERE -->
     <script>
-      // Number the publications in descending order (see basic.css).
+      /* Number the publications in descending order (see basic.css).
+         Use only block comments here: the minifier joins all lines. */
       document.querySelectorAll(".publications").forEach(function (div) {
         var count = div.querySelectorAll(":scope > ul > li").length;
         div.style.counterReset = "publication " + (count + 1);
