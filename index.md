@@ -695,6 +695,10 @@ listed above. Author names of Trixi.jl's main developers are in *italics*.
   9th June 2026, Nektar++ Workshop 2026, London, UK.
   [recording](https://cassyni.com/events/J74o4RitSpeGPLZ8KnnmrV)
 
+* **Trixi.jl: High-performance numerical simulation framework for PDEs**\\
+  *Winters*\\
+  27th March 2026, Julia4PDEs Workshop 2026, Amsterdam, The Netherlands.
+
 ### 2025
 
 * **A High-Order GPU-Accelerated Dynamical Core Based on Discontinuous Galerkin Methods**\\
