@@ -111,12 +111,13 @@
 <p>The newer versions of Enzyme.jl have been super helpful with their improved error messages - makes debugging much more manageable&#33;</p>
 <div class=page-foot >
   <div class=copyright >
-    &copy; <a href="https://github.com/trixi-framework/Trixi.jl/blob/main/AUTHORS.md" target=_blank  rel="noopener noreferrer">The Trixi Authors</a>. Last modified: December 07, 2026. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
+    &copy; <a href="https://github.com/trixi-framework/Trixi.jl/blob/main/AUTHORS.md" target=_blank  rel="noopener noreferrer">The Trixi Authors</a>. Last modified: December 08, 2026. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
   </div>
 </div>
 </div>
     <script>
-      // Number the publications in descending order (see basic.css).
+      /* Number the publications in descending order (see basic.css).
+         Use only block comments here: the minifier joins all lines. */
       document.querySelectorAll(".publications").forEach(function (div) {
         var count = div.querySelectorAll(":scope > ul > li").length;
         div.style.counterReset = "publication " + (count + 1);
