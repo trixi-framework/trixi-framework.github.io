@@ -151,6 +151,11 @@ listed above. Author names of Trixi.jl's main developers are in *italics*.
 
 ### 2026
 
+* Vassilev,
+  **Migration dynamics in a speatil model with myopic agents**,
+  Journal of Physics: Conference Series (3370) 012027, 2026.\\
+  [![doi:10.1088/1742-6596/3370/1/012027](https://zenodo.org/badge/doi/10.1088/1742-6596/3370/1/012027.svg)](https://doi.org/10.1088/1742-6596/3370/1/012027)
+
 * Bach, *Gassner*,
   **Entropy-conservative DGSEM for the multi-fluid 5-moment Vlasov-Maxwell-GLM equations**, 2026.\\
   [![arXiv:2612.06263](https://img.shields.io/badge/arXiv-2612.06263-yellow)](https://arxiv.org/abs/2612.06263)
