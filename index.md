@@ -690,6 +690,10 @@ listed above. Author names of Trixi.jl's main developers are in *italics*.
 
 ### 2026
 
+* **Fast and flexible numerical solutions for hyperbolic PDEs in Julia with Trixi.jl**\\
+  *Winters*\\
+  16th December 2026, Teknisk databehandling (TDB) Seminar, Uppsala, Sweden.
+
 * **Trixi.jl: Numerical Methods, Algorithms, and Software**\\
   *Gassner*\\
   9th June 2026, Nektar++ Workshop 2026, London, UK.
