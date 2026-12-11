@@ -131,6 +131,12 @@ listed above. Author names of Trixi.jl's main developers are in *italics*.
 
 ### 2027
 
+* Basak, *Babbar*, Kumar, Chandrashekar,
+  **Admissible Lax-Wendroff flux reconstruction method with automatic differentiation on adaptive curved meshes for relativistic hydrodynamics**,
+  Journal of Computational Physics (570) 115607, 2027.\\
+  [![arXiv:2604.20608](https://img.shields.io/badge/arXiv-2604.20608-yellow)](https://arxiv.org/abs/2604.20608)
+  [![doi:10.1016/j.jcp.2026.115607](https://zenodo.org/badge/doi/10.1016/j.jcp.2026.115607.svg)](https://doi.org/10.1016/j.jcp.2026.115607)
+
 * Meyer, Ratajczyk, Rackauckas,
   **ChromOps.jl: High-order simulation and discrete forward sensitivity analysis for chromatography models**,
   Computers & Chemical Engineering (216) 109928, 2027.\\
@@ -302,10 +308,6 @@ listed above. Author names of Trixi.jl's main developers are in *italics*.
   [![arXiv:2508.21427](https://img.shields.io/badge/arXiv-2508.21427-yellow)](https://arxiv.org/abs/2508.21427)
   [![doi:10.1016/j.jcp.2026.114959](https://zenodo.org/badge/doi/10.1016/j.jcp.2026.114959.svg)](https://doi.org/10.1016/j.jcp.2026.114959)
   [![reproduce me!](https://img.shields.io/badge/reproduce-me!-brightgreen)](https://github.com/ranocha/2025_ultrarelativistic_euler)
-
-* Basak, Babbar, Kumar, Chandrashekar
-  **Admissible Lax-Wendroff Flux Reconstruction Method with Automatic Differentiation on Adaptive Curved Meshes for Relativistic Hydrodynamics**, 2026.\\
-  [![arXiv:2604.20608](https://img.shields.io/badge/arXiv-2604.20608-yellow)](https://arxiv.org/abs/2604.20608)
 
 * Jiang, Lv, Chen,
   **A Structure-Preserving Graph Neural Solver for Parametric Hyperbolic Conservation Laws**, 2026.\\
