@@ -152,7 +152,7 @@ listed above. Author names of Trixi.jl's main developers are in *italics*.
 ### 2026
 
 * Vassilev,
-  **Migration dynamics in a speatil model with myopic agents**,
+  **Migration dynamics in a spatial model with myopic agents**,
   Journal of Physics: Conference Series (3370) 012027, 2026.\\
   [![doi:10.1088/1742-6596/3370/1/012027](https://zenodo.org/badge/doi/10.1088/1742-6596/3370/1/012027.svg)](https://doi.org/10.1088/1742-6596/3370/1/012027)
 
