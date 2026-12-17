@@ -868,10 +868,10 @@ Trixi.jl participated in the Google Summer of Code 2023, marking its initial ste
 (University of Augsburg, Germany),
 [Gregor Gassner](https://www.mi.uni-koeln.de/NumSim/gregor-gassner) (University of Cologne,
 Germany),
-[Hendrik Ranocha](https://ranocha.de/) (University of Hamburg, Germany),
+[Hendrik Ranocha](https://ranocha.de/) (Johannes Gutenberg University Mainz, Germany),
 [Andrew Winters](https://liu.se/en/employee/andwi94) (Linköping University, Sweden),
 [Jesse Chan](https://jlchan.github.io/) (UT Austin, US), and
-Andrés Rueda-Ramírez (Polytechnic University of Madrid (UPM), Spain)
+[Andrés Rueda-Ramírez](https://andres.rueda-ramirez.com) (Polytechnic University of Madrid (UPM), Spain)
 are the principal developers of
 [Trixi.jl](https://github.com/trixi-framework/Trixi.jl).
 [David A. Kopriva](https://www.math.fsu.edu/~kopriva/) (Florida State University,
@@ -906,6 +906,7 @@ There are a number of ways to reach out to us:
     -->
   </div>
   <div><!--
+    M3ODEL   --><img src="https://github.com/user-attachments/assets/dc903573-244f-4674-a0d4-019fef24bd4d" style="height: 120px; width: auto"><!--
     NumFOCUS --><img src="https://github.com/trixi-framework/Trixi.jl/assets/3637659/8496ac9e-b586-475f-adb7-69bcfc415185" style="height: 120px; width: auto"><!--
     -->
   </div>
@@ -953,5 +954,8 @@ through the project grant "High-Fidelity Laboratory for the Simulation of Celest
 This project has benefited from funding by the Spanish
 [Ministry of Science, Innovation, and Universities](https://www.ciencia.gob.es/en/)
 through the "Beatriz Galindo" grant no. BG23-00062.
+
+This project has benefited from funding by the
+[Mainz Institute of Multiscale Modeling (M³ODEL)](https://model.uni-mainz.de/).
 
 Trixi.jl is supported by [NumFOCUS](https://numfocus.org/) as an Affiliated Project.
