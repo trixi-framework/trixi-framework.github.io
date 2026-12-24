@@ -151,6 +151,11 @@ listed above. Author names of Trixi.jl's main developers are in *italics*.
 
 ### 2026
 
+* *Lampert*, *Winters*, *Ranocha*,
+  **Scaling and free-stream preservation of upwind summation-by-parts methods on curved meshes**, 2026.\\
+  [![arXiv:2612.39647](https://img.shields.io/badge/arXiv-2612.39647-yellow)](https://arxiv.org/abs/2612.39647)
+  [![reproduce me!](https://img.shields.io/badge/reproduce-me!-brightgreen)](https://github.com/ranocha/2026_fsp_upwind_sbp)
+
 * Vassilev,
   **Migration dynamics in a spatial model with myopic agents**,
   Journal of Physics: Conference Series (3370) 012027, 2026.\\
