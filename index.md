@@ -151,6 +151,11 @@ listed above. Author names of Trixi.jl's main developers are in *italics*.
 
 ### 2026
 
+* *Winters*,
+  **Provably stable open boundaries for shallow water flows over variable bathymetry**, 2026.\\
+  [![arXiv:2612.49097](https://img.shields.io/badge/arXiv-2612.49097-yellow)](https://arxiv.org/abs/2612.49097)
+  [![reproduce me!](https://img.shields.io/badge/reproduce-me!-brightgreen)](https://github.com/andrewwinters5000/2026_bndy_flux_bottom)
+
 * *Lampert*, *Winters*, *Ranocha*,
   **Scaling and free-stream preservation of upwind summation-by-parts methods on curved meshes**, 2026.\\
   [![arXiv:2612.39647](https://img.shields.io/badge/arXiv-2612.39647-yellow)](https://arxiv.org/abs/2612.39647)
